@@ -1,22 +1,65 @@
 
-# Supermarket Sales and Profitability Analysis
+# DSC293 - Data Science Fundamentals Assignment
+
+## Course Information
+- Course: DSC293 Data Science Fundamentals
+- Assignment: Applied Financial Data Analysis Using Python or R
+- University: COMSATS University Islamabad, Sahiwal Campus
 
 ## Project Overview
-This project focuses on analyzing supermarket sales and profitability using Python and Data Science techniques.
+This project focuses on financial data analysis using Python.
+It includes data cleaning, financial calculations, descriptive
+statistics, data visualization, probability, correlation,
+regression, and what-if analysis.
 
-The main objective is to understand sales performance, profit trends, customer purchasing behavior, and the factors affecting business profitability.
+## Datasets
 
-## Dataset Description
-The dataset contains supermarket sales information, including:
+### 1. Supermarket Dataset
+File: 01_supermarket.csv
 
-- Date
-- Sales
-- Profit
-- Marketing Expenses
-- Promotion
-- Payment Method
+This dataset contains information about sales, customers,
+discounts, product costs, expenses, and profits.
+
+### 2. Cafeteria Dataset
+File: 02_cafeteria.csv
+
+This dataset contains information about customers, meals,
+meal prices, ingredient costs, and food waste.
+
+### 3. E-commerce Dataset
+File: 03_ecommerce.csv
+
+This dataset contains information about website visitors,
+orders, returns, advertising costs, revenue, and profit.
+
+### 4. Stocks Dataset
+File: 04_stocks.csv
+
+This dataset contains stock market information including
+opening prices, closing prices, trading volume, and market index.
+
+### 5. Households Dataset
+File: 05_households.csv
+
+This dataset contains household income, family size,
+monthly expenses, savings, and residential area.
+
+## Analysis Tasks
+
+The assignment covers the following tasks:
+
+- A: Data Understanding and Cleaning
+- B: Financial Calculations
+- C: Descriptive Statistics
+- D: Data Visualization
+- E: Anomaly Detection and Ranking
+- F: Probability and Normal Distribution
+- G: Correlation and Linear Regression
+- H: Time Series or Group Analysis
+- I: What-if Analysis and Recommendations
 
 ## Tools and Technologies
+
 - Python
 - Google Colab
 - Pandas
@@ -25,41 +68,21 @@ The dataset contains supermarket sales information, including:
 - Seaborn
 - GitHub
 
-## Project Tasks
+## Project Structure
 
-1. Data Loading and Exploration
-2. Data Cleaning and Preprocessing
-3. Missing Values Analysis
-4. Duplicate Records Removal
-5. Descriptive Statistics
-6. Sales and Profit Analysis
-7. Data Visualization
-8. Outlier Detection
-9. Correlation Analysis
-10. Regression Analysis
-11. Time Series Analysis
-12. Results and Conclusion
+```text
+DSC293-Assignment/
+│
+├── data/
+│   ├── 01_supermarket.csv
+│   ├── 02_cafeteria.csv
+│   ├── 03_ecommerce.csv
+│   ├── 04_stocks.csv
+│   └── 05_households.csv
+│
+├── analysis.ipynb
+│
+└── README.md
 
-## Data Cleaning
-The dataset is checked for missing values and duplicate records.
 
-Data types are corrected, categorical values are standardized, and missing numerical values are handled where necessary.
-
-## Analysis and Visualization
-Different statistical methods and visualizations are used to understand sales trends, profitability, and relationships between variables.
-
-## Expected Outcomes
-- Better understanding of sales performance.
-- Identification of profit trends.
-- Understanding relationships between business variables.
-- Data-driven business insights.
-
-## Conclusion
-This project demonstrates the application of Python and Data Science techniques to supermarket sales and profitability analysis.
-
-## Author
-Data Science Student
-
-## Platform
-Google Colab and GitHub
 
